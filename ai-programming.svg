@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="430" viewBox="0 0 900 430" role="img" aria-labelledby="title desc">
+<title id="title">الذكاء الاصطناعي والبرمجة</title>
+<desc id="desc">رسم توضيحي لحاسوب محمول وأكواد برمجية ورمز للذكاء الاصطناعي</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e8f3ff"/><stop offset="1" stop-color="#c9e2f7"/></linearGradient>
+  <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#14264f"/><stop offset="1" stop-color="#2868a8"/></linearGradient>
+</defs>
+<rect width="900" height="430" rx="28" fill="url(#bg)"/>
+<circle cx="720" cy="95" r="48" fill="#ffffff" opacity=".55"/>
+<circle cx="170" cy="330" r="70" fill="#ffffff" opacity=".45"/>
+<rect x="190" y="72" width="520" height="270" rx="22" fill="#263b5b"/>
+<rect x="208" y="90" width="484" height="230" rx="12" fill="url(#screen)"/>
+<g fill="none" stroke-linecap="round" stroke-width="9">
+  <path d="M250 145h150M250 185h220M250 225h175M250 265h250" stroke="#7dd3fc"/>
+  <path d="M430 145h95M490 185h130M455 225h100M525 265h90" stroke="#a7f3d0"/>
+</g>
+<path d="M155 350h590l-45 35H200z" fill="#8aa3bd"/>
+<circle cx="450" cy="365" r="8" fill="#dceafa"/>
+<circle cx="730" cy="220" r="76" fill="#ffffff" stroke="#4b91c5" stroke-width="8"/>
+<path d="M730 163v114M673 220h114M690 180l80 80M770 180l-80 80" stroke="#2868a8" stroke-width="10" stroke-linecap="round"/>
+<circle cx="730" cy="220" r="24" fill="#f2c66d"/>
+<text x="450" y="415" font-family="Tahoma, Arial, sans-serif" font-size="20" text-anchor="middle" fill="#173b70">AI &amp; Programming</text>
+</svg>
